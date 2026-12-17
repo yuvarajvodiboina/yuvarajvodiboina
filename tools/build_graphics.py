@@ -8,7 +8,7 @@ Needs: pip install fonttools uharfbuzz, and Google Sans in ~/Library/Fonts.
 
     python tools/build_graphics.py <screenshots dir> <contributions.json>
 
-The screenshots dir holds shopgrade/keeptake/securevault/tubefocus .webp
+The screenshots dir holds shopgrade/securevault/token-doctor/soundbaton .webp
 (from yuvarajvodiboina.in/assets/screens/) and feathervid.webp (feathervid.com in
 light mode at 1440 px, banner cropped off, scaled to 1320x844). The JSON is the output of:
     gh api graphql -f query='{user(login:"yuvarajvodiboina"){contributionsCollection{
@@ -263,17 +263,18 @@ def link_pill(slug, label, primary):
 
 
 # ------------------------------------------------------------------ work
-# CodeHorizon's products (codehorizon.in lists 11: 8 live, 1 in testing, 2 retired) plus Feathervid,
-# the web app at feathervid.com, live since 6 Nov 2026.
-PRODUCTS, LIVE = 12, 9
+# CodeHorizon's products, as codehorizon.in lists them (16 Dec 2026): 14 in all, 11 live, SoundBaton
+# coming soon, 2 retired.
+PRODUCTS, LIVE = 14, 11
 FEATHER = "#ffe2d4"  # Feathervid's own soft accent
+SKY = "#dbe7ff"      # SoundBaton's
 
 WORK = [
     ("shopgrade", "ShopGrade", PEACH, "542", "tests", "Shopify audits"),
     ("securevault", "SecureVault", MINT, "AES-256", "", "Android vault"),
     ("feathervid", "Feathervid", FEATHER, "15", "browser tools", "Video and audio"),
-    ("keeptake", "Keeptake", LILAC, "207", "E2E checks", "Screen recorder"),
-    ("tubefocus", "TubeFocus", BUTTER, "63", "checks", "YouTube focus"),
+    ("token-doctor", "token-doctor", LILAC, "81", "tests", "AI token waste"),
+    ("soundbaton", "SoundBaton", SKY, "Mac + PC", "", "AirPods, shared"),
 ]
 
 
@@ -300,14 +301,17 @@ def work():
                    f'preserveAspectRatio="xMidYMid meet" href="{shot(slug)}"/>')
         else:
             img = (f'<image x="{fx:.1f}" y="{fy}" width="{fw:.1f}" height="{ih}" '
-                   f'preserveAspectRatio="{"xMinYMin" if slug == "feathervid" else "xMidYMin"} slice" href="{shot(slug)}"/>')
+                   f'preserveAspectRatio="{"xMinYMin" if slug in ("feathervid", "token-doctor") else "xMidYMin"} slice" href="{shot(slug)}"/>')
         body.append(f'<g class="float" style="animation-delay:{i * .6:.1f}s">'
                     f'<rect x="{fx:.1f}" y="{fy}" width="{fw:.1f}" height="{ih}" rx="14" fill="{TOP}" filter="url(#sh)"/>'
                     f'<g clip-path="url(#s{i})">{img}</g></g>')
-        body.append(text(x + 22, ty + 296, name, 40, "Bold", INK, track=-8))
+        ns = 40  # a long name steps down until it fits its tile
+        while width(name, ns, "Bold", -8) >= tw - 40:
+            ns -= 2
+        body.append(text(x + 22, ty + 296, name, ns, "Bold", INK, track=-8))
         body.append(text(x + 24, ty + 334, kind, 24, "Regular", MUTED))
         parts = [(metric, "Bold", SUN_TEXT)] + ([(" " + mlabel, "Medium", SUN_TEXT)] if mlabel else [])
-        assert sum(width(t, 28, w) for t, w, _ in parts) < tw - 40 and width(name, 40, "Bold", -8) < tw - 40, name
+        assert sum(width(t, 28, w) for t, w, _ in parts) < tw - 40 , name
         body.append(rich(x + 24, ty + 378, parts, 28))
     svg("work.svg", W, H, "Selected work",
         f"Selected work, {n} of {PRODUCTS} products. " + " ".join(
@@ -319,6 +323,7 @@ def work():
 # Merged pull requests to commons-app/apps-android-commons, newest first. Check the list with:
 #   gh search prs --author yuvarajvodiboina --merged --json repository,title,closedAt,url
 OSS = [
+    (7412, "24 Nov", "Description lines kept on their own lines"),
     (7360, "18 Nov", "Previews keep their shape on a failed load"),
     (7345, "18 Nov", "Shared photos can keep their location"),
     (7337, "15 Nov", "Samsung motion-photo clips removed"),
@@ -373,10 +378,10 @@ def open_source():
 # ------------------------------------------------------------------ latest
 # The newest entries of the shipping log, from codehorizon's changelog and git history.
 LATEST = [
-    ("23 NOV", "codehorizon.in", "Page changes now sweep a curved stroke across the screen, in each product’s colour.", PEACH),
-    ("18 NOV", "Open source", "Two more fixes merged into Wikimedia Commons: shared photos and failed previews.", MINT),
-    ("17 NOV", "Promo films", "Animated films for eight products, on YouTube, Google Play and codehorizon.in.", LILAC),
-    ("6 NOV", "Feathervid", "Free video and audio tools that run in the browser, live at feathervid.com.", BUTTER),
+    ("15 DEC", "Compass", "Out on Google Play for everyone, with true north, the sun and moon and a camera view.", PEACH),
+    ("15 DEC", "token-doctor", "On npm: finds why your AI coding agent burns tokens, and gives the fix.", LILAC),
+    ("12 DEC", "SoundBaton", "AirPods shared between a Mac and a Windows PC. Coming soon at soundbaton.com.", BUTTER),
+    ("24 NOV", "Open source", "A 13th fix merged into Wikimedia Commons: description lines kept apart.", MINT),
 ]
 
 
