@@ -9,7 +9,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const HERE = import.meta.dirname, OUT = process.env.OUT || resolve(HERE, '../../assets/show'), FPS = +(process.env.FPS || 25), QUALITY = process.env.Q || '72';
+const HERE = import.meta.dirname, OUT = process.env.OUT || resolve(HERE, '../../assets/posters'), FPS = +(process.env.FPS || 25), QUALITY = process.env.Q || '72';
 const [mode = 'still', ...pick] = process.argv.slice(2);
 const ALL = ['hero', 'hero:m', 'baton', 'vault', 'nicked', 'tube'];
 const jobs = pick.length ? pick : ALL;
