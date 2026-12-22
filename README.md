@@ -1,15 +1,22 @@
 <a href="https://yuvarajvodiboina.in"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/posters/hero-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/posters/hero-still.webp"><source media="(max-width: 600px)" srcset="assets/posters/hero-phone.webp"><img src="assets/posters/hero.webp" width="100%" alt="Yuvaraj Vodiboina. I get annoyed. Then I ship."></picture></a>
 
-My AirPods wouldn't follow me from my Mac to my PC. A normal person buys a second pair. I wrote an app for each computer and taught the two to talk to each other. That's how things get made around here.
+My AirPods wouldn't follow me from my Mac to my PC. A normal person buys a second pair. I wrote an app for each computer and taught the two to talk to each other.
 
-<a href="https://soundbaton.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/posters/baton-still.webp"><img src="assets/posters/baton.webp" width="50%" align="top" alt="SoundBaton: AirPods that follow play"></picture></a><a href="https://play.google.com/store/apps/details?id=com.codehorizon.calculator"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/posters/vault-still.webp"><img src="assets/posters/vault.webp" width="50%" align="top" alt="SecureVault: not a calculator"></picture></a><a href="https://play.google.com/store/apps/details?id=com.codehorizon.nicked"><img src="assets/posters/nicked.webp" width="50%" align="top" alt="Nicked: guess the cricketer"></a><a href="https://chromewebstore.google.com/detail/ghmoajebamiileeffdiplohlbgnhnadl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/posters/tube-still.webp"><img src="assets/posters/tube.webp" width="50%" align="top" alt="TubeFocus: you came for one video"></picture></a>
+### [SoundBaton](https://soundbaton.com)
+Press play on either computer and your AirPods go there. One app in Swift, one in C#, and an encrypted Bluetooth link between them. Switching to the PC used to take 23 seconds. Now it takes about 3. [Read the code](https://github.com/yuvarajvodiboina/SoundBaton).
 
-**[SoundBaton](https://soundbaton.com)** sends your AirPods to whichever computer you press play on. [The code is here](https://github.com/yuvarajvodiboina/SoundBaton).<br>**[SecureVault](https://play.google.com/store/apps/details?id=com.codehorizon.calculator)** does sums, until you type your PIN and press equals.<br>**[Nicked](https://play.google.com/store/apps/details?id=com.codehorizon.nicked)** hides one cricketer a day behind six clues.<br>**[TubeFocus](https://chromewebstore.google.com/detail/ghmoajebamiileeffdiplohlbgnhnadl)** clears YouTube's recommendations away, so your tap gets fixed.
+### [SecureVault](https://play.google.com/store/apps/details?id=com.codehorizon.calculator)
+A calculator that really calculates. Type your PIN, press equals, and it opens an encrypted vault.
 
-Eight more things that annoyed me:
+### [Feathervid](https://feathervid.com)
+Fifteen video and audio tools that run inside your browser. Your files stay on your computer.
 
-<a href="https://play.google.com/store/apps/details?id=com.speakercleaner.watereject.fixsound" title="Speaker Cleaner"><img src="assets/posters/icons/speaker-cleaner.webp" width="28" height="28" alt="Speaker Cleaner"></a> &nbsp;<a href="https://feathervid.com" title="Feathervid"><img src="assets/posters/icons/feathervid.webp" width="28" height="28" alt="Feathervid"></a> &nbsp;<a href="https://github.com/yuvarajvodiboina/token-doctor" title="token-doctor"><img src="assets/posters/icons/token-doctor.webp" width="28" height="28" alt="token-doctor"></a> &nbsp;<a href="https://shopgrade.in" title="ShopGrade"><img src="assets/posters/icons/shopgrade.webp" width="28" height="28" alt="ShopGrade"></a> &nbsp;<a href="https://chromewebstore.google.com/detail/keeptake-free-screen-reco/dbbpaodjhodpdiheeoogeflmfbcfbdcj" title="Keeptake"><img src="assets/posters/icons/keeptake.webp" width="28" height="28" alt="Keeptake"></a> &nbsp;<a href="https://chromewebstore.google.com/detail/niknpmlnbnfmodfdpemjloobmncknfaa" title="CSS Class Highlighter"><img src="assets/posters/icons/css-class-highlighter.webp" width="28" height="28" alt="CSS Class Highlighter"></a> &nbsp;<a href="https://play.google.com/store/apps/details?id=com.codehorizon.compass" title="Compass"><img src="assets/posters/icons/compass.webp" width="28" height="28" alt="Compass"></a> &nbsp;<a href="https://play.google.com/store/apps/details?id=com.codehorizon.companion" title="Companion AI"><img src="assets/posters/icons/companion.webp" width="28" height="28" alt="Companion AI"></a>
+### [token-doctor](https://github.com/yuvarajvodiboina/token-doctor)
+One command that shows where your AI coding agent wasted its tokens, what that cost, and how to fix it.
 
-I also made the Wikimedia Commons app [stop beeping during uploads](https://github.com/commons-app/apps-android-commons/pull/7071). The bug report said, "Which is very annoying."
+### [Wikimedia Commons](https://github.com/commons-app/apps-android-commons/pulls?q=is%3Apr+author%3Ayuvarajvodiboina+is%3Amerged)
+14 of my fixes are in its Android app. One [stopped it beeping](https://github.com/commons-app/apps-android-commons/pull/7071) all the way through every upload.
 
-Something small annoys you every day? [Tell me](mailto:yvodiboina@gmail.com). &nbsp;·&nbsp; [Portfolio](https://yuvarajvodiboina.in) &nbsp;·&nbsp; [CodeHorizon](https://codehorizon.in) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/yuvarajvodiboina/)
+---
+
+Twelve products live, all designed, built and shipped by me. [See the other eight](https://codehorizon.in/products/), or [tell me what annoys you](mailto:yvodiboina@gmail.com).
