@@ -18,16 +18,15 @@ img { display: block; }
 
 /* hero */
 #hero { background: var(--red); }
-#hero h1 { left: 70px; bottom: 52px; font-size: 170px; line-height: .95; }
-#hero .who { position: absolute; left: 76px; top: 60px; font-weight: 700; font-size: 34px; letter-spacing: -.025em; }
-#hero .wall { position: absolute; left: 640px; top: -330px; width: 1500px; height: 1700px; transform-origin: 50% 50%; display: flex; gap: 44px; }
+#hero h1 { left: 64px; bottom: 40px; font-size: 138px; line-height: 1.06; }
+#hero .who { position: absolute; left: 68px; top: 48px; font-weight: 700; font-size: 34px; letter-spacing: -.025em; }
+#hero .wall { position: absolute; left: 885px; top: -520px; width: 1500px; height: 1700px; transform-origin: 50% 50%; display: flex; gap: 44px; }
 #hero .col { display: flex; flex-direction: column; gap: 44px; flex: none; }
 #hero .c0 { width: 560px; } #hero .c1 { width: 292px; } #hero .c2 { width: 560px; } #hero .c3 { width: 292px; }
 
 /* soundbaton */
 #baton { background: radial-gradient(120% 130% at 50% 118%, #3f83ff 0, #1b4fd0 34%, #0c2160 72%, #091743 100%); color: #fff; }
-#baton h1 { left: 0; right: 0; text-align: center; top: 58px; font-size: 104px; }
-#baton h1 span { padding-right: 0; }
+#baton h1 { left: 44px; top: 36px; font-size: 80px; }
 .dev { position: absolute; }
 .scr { position: absolute; left: 0; top: 0; overflow: hidden; background: #000; }
 .mac .scr { width: 560px; height: 356px; border: 11px solid #08090c; border-radius: 24px 24px 6px 6px; box-shadow: 0 40px 80px rgb(0 0 30 / .5); }
@@ -50,15 +49,15 @@ img { display: block; }
 .pp { position: absolute; left: 50%; top: 40%; width: 104px; height: 104px; margin: -52px 0 0 -52px; border-radius: 50%; background: #fff; z-index: 3; }
 .pp svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 #buds { position: absolute; width: 270px; left: -135px; top: -135px; filter: drop-shadow(0 26px 24px rgb(0 8 50 / .55)); }
-.cur { position: absolute; width: 54px; z-index: 9; filter: drop-shadow(0 5px 6px rgb(0 0 0 / .45)); }
+.cur { position: absolute; width: 38px; z-index: 9; filter: drop-shadow(0 5px 6px rgb(0 0 0 / .45)); }
 
 /* the two halves */
-.half h1 { left: 56px; top: 52px; font-size: 118px; }
+.half h1 { left: 44px; top: 36px; font-size: 80px; }
 #vault { background: #2b2f86; color: var(--paper); }
 #nicked { background: #ffb700; }
-.half .phone { position: absolute; left: 50%; border-width: 10px; border-radius: 54px; box-shadow: 0 40px 70px rgb(0 0 0 / .35); }
-.half .phone img { border-radius: 42px; }
-.ui { position: absolute; inset: 0; container-type: inline-size; border-radius: 42px; overflow: hidden; }
+.half .phone { position: absolute; left: 640px; border-width: 8px; border-radius: 38px; box-shadow: 0 40px 70px rgb(0 0 0 / .35); }
+.half .phone img { border-radius: 30px; }
+.ui { position: absolute; inset: 0; container-type: inline-size; border-radius: 30px; overflow: hidden; }
 .calc__screen { position: absolute; left: 3.04%; right: 3.04%; top: 14.07%; height: 18.87%; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end; padding: 0 5.71cqw 0 0; background: #F0EFF7; color: #1B1B21; white-space: nowrap; }
 .calc__val { font: 600 13.39cqw/.86 J; letter-spacing: -.013em; }
 .key { position: absolute; border-radius: 7.86cqw; width: 22.14%; height: 9.35%; }
@@ -80,36 +79,26 @@ img { display: block; }
 
 /* tubefocus */
 #tube { background: #1f2d0d; }
-#tube .page { position: absolute; left: 70px; top: 64px; width: 1460px; height: 900px; border-radius: 22px 22px 0 0; background: #FBF9F2; overflow: hidden; }
-#tube .bar { height: 58px; background: #E7E5DA; display: flex; align-items: center; padding: 0 24px; gap: 11px; }
-#tube .bar i { width: 15px; height: 15px; border-radius: 50%; background: #c9c6b8; }
-#tube .bar b { margin-left: 26px; height: 32px; width: 620px; border-radius: 16px; background: #FBF9F2; }
-#tube .video { position: absolute; left: 44px; top: 98px; width: 850px; height: 478px; border-radius: 16px; overflow: hidden; background: linear-gradient(150deg, #22374b, #0d1620); }
-#tube .vt { position: absolute; left: 44px; top: 600px; font-weight: 750; font-size: 38px; letter-spacing: -.03em; }
+#tube .page { position: absolute; left: 36px; top: 34px; width: 728px; height: 500px; border-radius: 14px 14px 0 0; background: #FBF9F2; overflow: hidden; }
+#tube .bar { height: 34px; background: #E7E5DA; display: flex; align-items: center; padding: 0 24px; gap: 11px; }
+#tube .bar i { width: 10px; height: 10px; border-radius: 50%; background: #c9c6b8; }
+#tube .bar b { margin-left: 14px; height: 18px; width: 300px; border-radius: 16px; background: #FBF9F2; }
+#tube .video { position: absolute; left: 24px; top: 58px; width: 384px; height: 216px; border-radius: 10px; overflow: hidden; background: linear-gradient(150deg, #22374b, #0d1620); }
+#tube .vt { position: absolute; left: 24px; top: 288px; font-weight: 750; font-size: 25px; letter-spacing: -.03em; }
 #tube .vm { position: absolute; left: 44px; top: 658px; height: 18px; border-radius: 9px; background: #dedbcf; }
-#tube .prog { position: absolute; left: 26px; right: 26px; bottom: 24px; height: 7px; border-radius: 4px; background: rgb(255 255 255 / .28); }
+#tube .prog { position: absolute; left: 14px; right: 14px; bottom: 13px; height: 5px; border-radius: 4px; background: rgb(255 255 255 / .28); }
 #tube .prog i { display: block; height: 100%; border-radius: 4px; background: #ff3b2f; }
-#tube .card { position: absolute; left: 934px; width: 482px; height: 136px; display: flex; gap: 20px; align-items: center; transform-origin: 50% 50%; }
-#tube .th { flex: none; width: 236px; height: 133px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 38px; line-height: .9; letter-spacing: -.045em; text-align: center; color: #fff; }
-#tube .card p { font-weight: 650; font-size: 25px; line-height: 1.16; letter-spacing: -.02em; }
-#tube h1 { left: 938px; top: 176px; font-size: 108px; color: #2c4110; }
-#tube .modes { position: absolute; left: 539px; bottom: 46px; width: 640px; margin-left: -320px; height: 98px; padding: 11px; border-radius: 49px; background: #fff; box-shadow: 0 24px 60px rgb(20 30 0 / .4), 0 0 0 1px rgb(0 0 0 / .06); display: grid; grid-template-columns: repeat(3, 1fr); }
-#tube .modes span { display: grid; place-items: center; font-weight: 700; font-size: 33px; letter-spacing: -.025em; z-index: 1; }
-#tube .modes i { position: absolute; top: 11px; width: 206px; height: 76px; border-radius: 38px; background: #CBE58B; }
+#tube .card { position: absolute; left: 430px; width: 280px; height: 66px; display: flex; gap: 12px; align-items: center; transform-origin: 50% 50%; }
+#tube .th { flex: none; width: 116px; height: 66px; border-radius: 8px; display: grid; place-items: center; font-weight: 800; font-size: 21px; line-height: .9; letter-spacing: -.045em; text-align: center; color: #fff; }
+#tube .card p { font-weight: 650; font-size: 16px; line-height: 1.16; letter-spacing: -.02em; }
+#tube h1 { left: 430px; top: 80px; font-size: 62px; color: #2c4110; }
+#tube .modes { position: absolute; left: 252px; bottom: 44px; width: 372px; margin-left: -186px; height: 62px; padding: 7px; border-radius: 31px; background: #fff; box-shadow: 0 24px 60px rgb(20 30 0 / .4), 0 0 0 1px rgb(0 0 0 / .06); display: grid; grid-template-columns: repeat(3, 1fr); }
+#tube .modes span { display: grid; place-items: center; font-weight: 700; font-size: 22px; letter-spacing: -.025em; z-index: 1; }
+#tube .modes i { position: absolute; top: 7px; width: 119px; height: 48px; border-radius: 24px; background: #CBE58B; }
 
-/* shelf */
-#shelf { background: #ff8fb1; }
-#shelf h1 { left: 70px; top: 56px; font-size: 128px; }
-#shelf .win, #shelf .phone { position: absolute; box-shadow: 0 30px 60px -6px rgb(90 0 40 / .42); }
-
-/* ding */
-#ding { background: var(--ink); }
-#ding .grid { position: absolute; inset: 0; }
-#ding .grid b { position: absolute; font-weight: 800; letter-spacing: -.05em; line-height: 1; white-space: nowrap; }
-#ding h1 { color: var(--paper); }
 </style>
 <body>
-<div class="scene" id="hero"><div class="wall"></div><p class="who">Yuvaraj Vodiboina</p><h1><span><b>I get</b></span><span><b>annoyed.</b></span><span><b>Then</b></span><span><b>I ship.</b></span></h1></div>
+<div class="scene" id="hero"><div class="wall"></div><p class="who">Yuvaraj Vodiboina</p><h1><span><b>I get annoyed.</b></span><span><b>Then I ship.</b></span></h1></div>
 
 <div class="scene" id="baton"><h1></h1>
   <div class="dev mac"><div class="scr"><div class="media song"></div><i class="notch"></i><div class="dim"></div><div class="bars"></div><div class="pp"><svg viewBox="0 0 104 104"></svg></div></div><div class="base"></div></div>
@@ -126,16 +115,12 @@ img { display: block; }
 <div class="scene half" id="nicked"><h1><span><b>Guess the</b></span><span><b>cricketer.</b></span></h1><div class="phone"><img src="src/nicked.webp"></div></div>
 
 <div class="scene" id="tube"><div class="page"><div class="bar"><i></i><i></i><i></i><b></b></div>
-  <div class="video"><div class="prog"><i></i></div><svg style="position:absolute;left:50%;top:50%;width:132px;margin:-66px" viewBox="0 0 104 104"><circle cx="52" cy="52" r="52" fill="#fff"/><path d="M42 32v40l33-20z" fill="#121110"/></svg></div>
+  <div class="video"><div class="prog"><i></i></div><svg style="position:absolute;left:50%;top:50%;width:68px;margin:-34px" viewBox="0 0 104 104"><circle cx="52" cy="52" r="52" fill="#fff"/><path d="M42 32v40l33-20z" fill="#121110"/></svg></div>
   <p class="vt">How to fix a dripping tap</p>
   <h1><span><b>You came</b></span><span><b>for one</b></span><span><b>video.</b></span></h1><div class="cards"></div></div>
   <div class="modes"><i></i><span>Learn</span><span>Watch</span><span>Explore</span></div>
   <svg class="cur" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.3 2.9 6.6 3.2-1.4-2.9-6.4h6.4z" fill="#111" stroke="#fff" stroke-width="1.5"/></svg>
 </div>
-
-<div class="scene" id="shelf"><h1><span><b>These annoyed</b></span><span><b>me too.</b></span></h1></div>
-
-<div class="scene" id="ding"><div class="grid"></div><h1><span><b>Shh.</b></span></h1></div>
 
 <script>
 const Q = new URLSearchParams(location.search), name = Q.get('scene') || 'hero', M = Q.has('m');
@@ -151,13 +136,13 @@ const rise = (els, t, at, gap = .09, d = .8) => els.forEach((b, i) => b.style.tr
 
 const scenes = {
   hero() {
-    size(M ? 1000 : 1600, M ? 1320 : 860); window.DUR = 2.6; window.LOOP = 1; window.STILL = 2.6;
+    size(M ? 1000 : 1600, M ? 760 : 540); window.DUR = 2.6; window.LOOP = 1; window.STILL = 2.6;
     const win = n => `<div class="win"><img src="src/${n}.webp"></div>`, ph = n => `<div class="phone"><img src="src/${n}.webp"></div>`;
     const cols = M ? [[win('shopgrade'), win('feathervid'), win('soundbaton')], [ph('nicked'), ph('securevault')], [win('cssclass'), win('tubefocus'), win('keeptake')], [ph('compass'), ph('speaker')]]
       : [[win('soundbaton'), win('feathervid')], [ph('nicked'), ph('securevault')], [win('shopgrade'), win('tubefocus'), win('keeptake')], [ph('compass'), ph('speaker')]];
     const wall = $('.wall'); wall.innerHTML = cols.map((c, i) => `<div class="col c${i}">${c.join('')}</div>`).join('');
     const C = $$('.col'), off = M ? [-40, -220, 40, -150] : [548, 4, 150, 60], from = M ? [-420, -460, -360, -460] : [420, -460, 520, -460];
-    if (M) { css(wall, { left: '-90px', top: '-836px' }); css($('#hero h1'), { left: '56px', bottom: '40px', fontSize: '172px' }); css($('.who'), { left: '64px', top: '560px', fontSize: '46px' }); }
+    if (M) { css(wall, { left: '-60px', top: '-1010px' }); css($('#hero h1'), { left: '50px', bottom: '40px', fontSize: '138px' }); css($('.who'), { left: '56px', top: '376px', fontSize: '42px' }); }
     return t => {
       const z = out(seg(t, 0, 2.4));
       wall.style.transform = `perspective(2600px) rotateX(${lerp(54, 46, z)}deg) rotateZ(${lerp(-44, -34, z)}deg) scale(${lerp(1.12, 1, z)})`;
@@ -166,15 +151,14 @@ const scenes = {
   },
 
   baton() {
-    size(M ? 1000 : 1600, M ? 1180 : 860); window.DUR = 6.4; window.LOOP = 0; window.STILL = 1.2;
-    $('#baton h1').innerHTML = (M ? ['AirPods that', 'follow the', 'play button.'] : ['AirPods that follow', 'the play button.']).map(x => `<span><b>${x}</b></span>`).join('');
-    const mac = $('.mac'), pc = $('.pc'), k = M ? .76 : 1;
-    const pos = M ? [[36, 760], [532, 760]] : [[150, 430], [890, 440]];
+    size(800, 500); window.DUR = 6.4; window.LOOP = 0; window.STILL = 1.2;
+    $('#baton h1').innerHTML = ['AirPods that', 'follow play.'].map(x => `<span><b>${x}</b></span>`).join('');
+    const mac = $('.mac'), pc = $('.pc'), k = .5;
+    const pos = [[76, 300], [444, 304]];
     [mac, pc].forEach((d, i) => css(d, { left: pos[i][0] + 'px', top: pos[i][1] + 'px', transform: `scale(${k})`, transformOrigin: '0 0' }));
-    if (M) css($('#baton h1'), { fontSize: '150px', top: '54px' });
     $$('.bars').forEach(b => b.innerHTML = '<i></i>'.repeat(29));
     const PLAY = '<path d="M42 32v40l33-20z" fill="#0b1f4d"/>', PAUSE = '<path d="M36 33h11v38H36zM57 33h11v38H57z" fill="#0b1f4d"/>';
-    const at = i => [pos[i][0] + 280 * k, pos[i][1] - (M ? 86 : 38)];
+    const at = i => [pos[i][0] + 280 * k, pos[i][1] - 24];
     const btn = i => [pos[i][0] + 292 * k, pos[i][1] + 150 * k];
     const toPC = 1.7, toMac = 4.9, D = window.DUR, fly = .85;
     const dev = (d, on, t, seed) => {                              // on: 1 playing, 0 paused
@@ -185,8 +169,8 @@ const scenes = {
       const b = seg(t, toPC, .22) - seg(t, toMac, .22);              // 0 on the Mac, 1 on the PC
       dev(mac, 1 - b, t, 0); dev(pc, b, t, 3);
       const f = io(seg(t, toPC + .06, fly)) - io(seg(t, toMac + .06, fly)), a = at(0), c = at(1);
-      const arc = Math.sin(Math.PI * f), up = -46, bob = Math.sin(t / D * Math.PI * 4) * 5;
-      $('.budbox').style.transform = `translate(${lerp(a[0], c[0], f)}px, ${lerp(a[1], c[1], f) - arc * up + bob}px) rotate(${arc * (t < 3.3 ? 12 : -12)}deg) scale(${(M ? 1.05 : 1) + arc * .1})`;
+      const arc = Math.sin(Math.PI * f), up = -12, bob = Math.sin(t / D * Math.PI * 4) * 5;
+      $('.budbox').style.transform = `translate(${lerp(a[0], c[0], f)}px, ${lerp(a[1], c[1], f) - arc * up + bob}px) rotate(${arc * (t < 3.3 ? 12 : -12)}deg) scale(${.56 + arc * .05})`;
       const p = btn(0), q = btn(1), rest = [(p[0] + q[0]) / 2 + 20, Math.max(p[1], q[1]) + 130 * k];
       const m1 = io(seg(t, .75, .8)), m2 = io(seg(t, 3.9, .85)), m3 = io(seg(t, 5.6, .7));
       let x = lerp(rest[0], q[0], m1), y = lerp(rest[1], q[1], m1); x = lerp(x, p[0], m2); y = lerp(y, p[1], m2); x = lerp(x, rest[0], m3); y = lerp(y, rest[1], m3);
@@ -197,8 +181,8 @@ const scenes = {
   },
 
   vault() {
-    size(800, 1000); window.DUR = 5.6; window.LOOP = 0; window.STILL = 1.9;
-    const w = 352; css($('#vault .phone'), { width: w + 'px', marginLeft: -w / 2 + 'px', top: '312px' });
+    size(800, 500); window.DUR = 5.6; window.LOOP = 0; window.STILL = 1.9;
+    const w = 224; css($('#vault .phone'), { width: w + 'px', marginLeft: -w / 2 + 'px', top: '32px' });
     const taps = [[1, 4, .5], [1, 3, .85], [1, 2, 1.2], [0, 5, 1.55], [3, 5, 2.1]], digits = '2580', box = $('#vault .keys');
     box.innerHTML = taps.map(() => '<i class="key"></i>').join('');
     $$('.key', box).forEach((e, i) => css(e, { left: (17 + taps[i][0] * 134.33) / 5.6 + '%', top: (525 + (taps[i][1]) * 123.25) / 12.08 + '%' }));
@@ -209,24 +193,17 @@ const scenes = {
     };
   },
   nicked() {
-    size(800, 1000); window.DUR = 0; window.STILL = 0;
-    const w = 352; css($('#nicked .phone'), { width: w + 'px', marginLeft: -w / 2 + 'px', top: '312px' });
+    size(800, 500); window.DUR = 0; window.STILL = 0;
+    const w = 224; css($('#nicked .phone'), { width: w + 'px', marginLeft: -w / 2 + 'px', top: '32px' });
     return () => {};
   },
 
   tube() {
-    size(M ? 1000 : 1600, M ? 1300 : 860); window.DUR = 6.6; window.LOOP = 0; window.STILL = 3.9;
+    size(800, 500); window.DUR = 6.6; window.LOOP = 0; window.STILL = 3.9;
     const L = [['100<br>DAYS', '#e23d28', 'I lived in a submarine for 100 days'], ['LOUD', '#7b2ff7', 'The 10 loudest birds, ranked'], ['EVERY<br>SPOON', '#0a8f6a', 'He bought every spoon in town'], ['SOUP?', '#e08a00', 'Is cereal a soup? (part 7)']];
     const box = $('.cards'); box.innerHTML = L.map(([a, c, p]) => `<div class="card"><div class="th" style="background:${c}">${a}</div><p>${p}</p></div>`).join('');
     const cards = $$('.card'), h = $('#tube h1'), modes = $('.modes');
-    const y0 = i => (M ? 640 : 98) + i * (M ? 117 : 153);
-    if (M) {
-      css($('#tube .page'), { left: '44px', width: '912px', height: '1300px' });
-      css($('#tube .video'), { left: '32px', width: '848px', height: '440px', top: '88px' }); css($('#tube .vt'), { left: '32px', top: '546px', fontSize: '46px' }); $$('#tube .vm').forEach(e => e.style.display = 'none');
-      css($('#tube .bar b'), { width: '480px' });
-      cards.forEach(c => css(c, { left: '32px', width: '848px', height: '112px' })); $$('#tube .th').forEach(e => css(e, { width: '196px', height: '110px', fontSize: '34px' })); $$('#tube .card p').forEach(e => e.style.fontSize = '36px');
-      css(modes, { left: '50%' }); css(h, { left: '34px', top: '648px', fontSize: '146px' }); css(modes, { bottom: '34px' });
-    }
+    const y0 = i => 58 + i * 77;
     cards.forEach((c, i) => c.style.top = y0(i) + 'px');
     const words = $$('#tube h1 b'), click = 1.35;
     return t => {
@@ -237,38 +214,14 @@ const scenes = {
           : { transform: `translate(${(rnd(i + 2) - .5) * 160 * k}px, ${1900 * k * k - 130 * Math.min(k, .4) * (k > 0)}px) rotate(${(rnd(i + 5) - .5) * 70 * k}deg)`, opacity: 1 });
       });
       const hide = seg(t, 5.4, .3); rise(words, t, 2.15, .1, .8); h.style.opacity = 1 - hide;
-      const m = io(seg(t, click, .32)) - io(seg(t, 5.55, .4)); css($('.modes i'), { left: lerp(423, 11, m) + 'px' });
-      const X = M ? 500 : 539, Y = S.offsetHeight - (M ? 80 : 92), a = [X + 330, Y - 120], b = [X - 190, Y - 4], g = io(seg(t, .35, .85)), r = io(seg(t, 4.6, 1));
+      const m = io(seg(t, click, .32)) - io(seg(t, 5.55, .4)); css($('.modes i'), { left: lerp(246, 7, m) + 'px' });
+      const X = 252, Y = 425, a = [X + 210, Y - 60], b = [X - 112, Y - 2], g = io(seg(t, .35, .85)), r = io(seg(t, 4.6, 1));
       const press = 1 - clamp(Math.abs(t - click) / .14);
       css($('#tube .cur'), { left: lerp(lerp(a[0], b[0], g), a[0], r) + 'px', top: lerp(lerp(a[1], b[1], g), a[1], r) + 'px', transform: `scale(${1 - press * .2})` });
       $('#tube .prog i').style.width = '28%';
     };
   },
 
-  shelf() {
-    size(M ? 1000 : 1600, M ? 1080 : 820); window.DUR = 0; window.STILL = 0;
-    const L = M ? [['w', 'shopgrade', -150, 470, 640], ['w', 'feathervid', 520, 430, 640], ['w', 'cssclass', -60, 860, 620], ['w', 'keeptake', 520, 840, 640], ['p', 'speaker', 40, 560, 270], ['p', 'companion', 690, 560, 270], ['p', 'compass', 350, 480, 300]]
-      : [['w', 'feathervid', 1010, 70, 660], ['w', 'shopgrade', -60, 420, 640], ['w', 'keeptake', 1090, 410, 640], ['w', 'cssclass', 480, 370, 640], ['p', 'speaker', 356, 500, 232], ['p', 'companion', 1012, 500, 232], ['p', 'compass', 672, 430, 256]];
-    L.forEach(([k, n, x, y, w]) => { const d = document.createElement('div'); d.className = k === 'w' ? 'win' : 'phone'; d.innerHTML = `<img src="src/${n}.webp">`; css(d, { left: x + 'px', top: y + 'px', width: w + 'px' }); S.append(d); });
-    if (M) css($('#shelf h1'), { left: '56px', top: '46px', fontSize: '134px' });
-    return () => {};
-  },
-
-  ding() {
-    size(M ? 1000 : 1600, M ? 900 : 620); window.DUR = 6; window.LOOP = 0; window.STILL = 2.5;
-    const fs = M ? 138 : 112, cw = fs * 2.62, ch = fs * .98, cols = Math.ceil(S.offsetWidth / cw) + 1, rows = Math.ceil(S.offsetHeight / ch);
-    const cells = []; for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) cells.push([c * cw - (r % 2) * cw / 2 + (M ? 26 : 40), r * ch + (S.offsetHeight - rows * ch) / 2]);
-    const order = cells.map((_, i) => i).sort((a, b) => rnd(a + 3) - rnd(b + 3)), N = cells.length, grid = $('.grid');
-    grid.innerHTML = cells.map(([x, y]) => `<b style="left:${x}px;top:${y}px;font-size:${fs}px">ding.</b>`).join('');
-    const E = $$('#ding .grid b'), at = []; order.forEach((c, i) => at[c] = i < 3 ? -.6 + i * .3 : .1 + 2.6 * (i / N) ** .5);
-    const h = $('#ding h1'); css(h, { fontSize: (M ? 330 : 300) + 'px', left: (M ? 60 : 76) + 'px', bottom: (M ? 60 : 40) + 'px' });
-    const mix = (a, b, k) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], k))).join(' ')})`;
-    return t => {
-      const cut = t > 3.05;
-      E.forEach((e, i) => { const k = (t - at[i]) / .5; const on = t >= at[i] && !cut; css(e, { visibility: on ? 'visible' : 'hidden', color: mix([238, 74, 34], [118, 108, 98], clamp(k)), transform: `scale(${1 + .16 * (1 - clamp(k * 2.2))})` }); });
-      rise($$('#ding h1 b'), t, 3.55, 0, .8); h.style.opacity = t > 3.5 ? 1 - seg(t, 5.6, .3) : 0;
-    };
-  },
 };
 const draw = scenes[name]();
 window.seek = t => { draw(t); document.body.offsetHeight; };

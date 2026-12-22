@@ -11,7 +11,7 @@ import { pathToFileURL } from 'node:url';
 
 const HERE = import.meta.dirname, OUT = process.env.OUT || resolve(HERE, '../../assets/show'), FPS = +(process.env.FPS || 25), QUALITY = process.env.Q || '72';
 const [mode = 'still', ...pick] = process.argv.slice(2);
-const ALL = ['hero', 'hero:m', 'baton', 'baton:m', 'vault', 'nicked', 'tube', 'tube:m', 'ding', 'ding:m', 'shelf', 'shelf:m'];
+const ALL = ['hero', 'hero:m', 'baton', 'vault', 'nicked', 'tube'];
 const jobs = pick.length ? pick : ALL;
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const run = promisify(execFile), sleep = ms => new Promise(r => setTimeout(r, ms));
