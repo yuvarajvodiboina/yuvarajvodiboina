@@ -3,7 +3,7 @@
 My AirPods wouldn't follow me from my Mac to my PC. A normal person buys a second pair. I wrote an app for each computer and taught the two to talk to each other.
 
 ### [SoundBaton](https://soundbaton.com)
-Press play on either computer and your AirPods go there. One app in Swift, one in C#, and an encrypted Bluetooth link between them. Switching to the PC used to take 23 seconds. Now it takes about 3, and coming back to the Mac takes 1–2. [Read the code](https://github.com/yuvarajvodiboina/SoundBaton).
+Press play on either computer and your AirPods go there. One app in Swift, one in C#, and an encrypted Bluetooth link between them. Switching to the PC used to take 23 seconds. Now it takes 1–2. [Read the code](https://github.com/yuvarajvodiboina/SoundBaton).
 
 ### [SecureVault](https://play.google.com/store/apps/details?id=com.codehorizon.calculator)
 A calculator that really calculates. Type your PIN, press equals, and it opens an encrypted vault.
